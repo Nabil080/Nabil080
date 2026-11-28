@@ -18,19 +18,19 @@
 | <a href="https://tierlore.com"><img src="assets/tierlore.webp" alt="TierLore" width="400"></a> | <a href="https://play.google.com/store/apps/details?id=studio.kozuma.rewind"><img src="assets/rewind.webp" alt="Rewind" width="400"></a> |
 | Anime tier lists that spoil nothing<br>[**Open the site**](https://tierlore.com) · [code](https://github.com/Nabil080/TierLore) | Your year in photos as story cards, on your phone<br>[**Get it on Google Play**](https://play.google.com/store/apps/details?id=studio.kozuma.rewind) · [site code](https://github.com/Nabil080/rewind-site) |
 
-| [Night Heist](https://kozumagames.itch.io/night-heist) | [E7 Bot](https://github.com/Nabil080/e7bot) |
+| [Pactum](https://kozumagames.itch.io/pactum) | [E7 Bot](https://github.com/Nabil080/e7bot) |
 |---|---|
-| <a href="https://kozumagames.itch.io/night-heist"><img src="assets/night-heist.webp" alt="Night Heist" width="400"></a> | <a href="https://github.com/Nabil080/e7bot"><img src="assets/e7bot.webp" alt="E7 Bot" width="400"></a> |
-| Sneak through a museum at night without getting caught<br>[**Play in your browser**](https://kozumagames.itch.io/night-heist) · [code](https://github.com/Nabil080/night-heist) | Plays Epic Seven on its own: it reads the screen and clicks<br>[**See how it works**](https://github.com/Nabil080/e7bot) |
+| <a href="https://kozumagames.itch.io/pactum"><img src="assets/pactum.webp" alt="Pactum" width="400"></a> | <a href="https://github.com/Nabil080/e7bot"><img src="assets/e7bot.webp" alt="E7 Bot" width="400"></a> |
+| Sign the devil's contracts, where every gift has a price<br>[**Play in your browser**](https://kozumagames.itch.io/pactum) · [code](https://github.com/Nabil080/pactum) | Plays Epic Seven on its own: it reads the screen and clicks<br>[**See how it works**](https://github.com/Nabil080/e7bot) |
 
 ## More games
 
 All of them play in your browser on [itch.io](https://kozumagames.itch.io).
 
-| [Invaders Reloaded](https://kozumagames.itch.io/invaders-reloaded) | [Asteroids](https://kozumagames.itch.io/asteroids) | [Flappy Square](https://kozumagames.itch.io/flappy-square) | [Dungeon Collapse](https://kozumagames.itch.io/dungeoncollapse) |
+| [Night Heist](https://kozumagames.itch.io/night-heist) | [Invaders Reloaded](https://kozumagames.itch.io/invaders-reloaded) | [Asteroids](https://kozumagames.itch.io/asteroids) | [Flappy Square](https://kozumagames.itch.io/flappy-square) |
 |---|---|---|---|
-| <a href="https://kozumagames.itch.io/invaders-reloaded"><img src="assets/invaders-reloaded.webp" alt="Invaders Reloaded" width="190"></a> | <a href="https://kozumagames.itch.io/asteroids"><img src="assets/asteroids.webp" alt="Asteroids" width="190"></a> | <a href="https://kozumagames.itch.io/flappy-square"><img src="assets/flappy-square.webp" alt="Flappy Square" width="190"></a> | <a href="https://kozumagames.itch.io/dungeoncollapse"><img src="assets/dungeon-collapse.webp" alt="Dungeon Collapse" width="190"></a> |
-| Arcade shooter ([code](https://github.com/Nabil080/invaders-reloaded)) | The arcade classic ([code](https://github.com/Nabil080/asteroids)) | Flappy Bird with a square ([code](https://github.com/Nabil080/flappy-square)) | Game jam puzzle ([code](https://github.com/Nabil080/dungeon-collapse)) |
+| <a href="https://kozumagames.itch.io/night-heist"><img src="assets/night-heist.webp" alt="Night Heist" width="190"></a> | <a href="https://kozumagames.itch.io/invaders-reloaded"><img src="assets/invaders-reloaded.webp" alt="Invaders Reloaded" width="190"></a> | <a href="https://kozumagames.itch.io/asteroids"><img src="assets/asteroids.webp" alt="Asteroids" width="190"></a> | <a href="https://kozumagames.itch.io/flappy-square"><img src="assets/flappy-square.webp" alt="Flappy Square" width="190"></a> |
+| Stealth in a museum at night ([code](https://github.com/Nabil080/night-heist)) | Arcade shooter ([code](https://github.com/Nabil080/invaders-reloaded)) | The arcade classic ([code](https://github.com/Nabil080/asteroids)) | Flappy Bird with a square ([code](https://github.com/Nabil080/flappy-square)) |
 
 ## Tools I made for myself
 
